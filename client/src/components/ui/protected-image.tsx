@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { cn } from '@/lib/utils';
+import { cn, withBase } from '@/lib/utils';
 
 interface ProtectedImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
   src: string;
@@ -23,7 +23,7 @@ export function ProtectedImage({
   rotation,
   ...props 
 }: ProtectedImageProps) {
-  const [imgSrc, setImgSrc] = useState(src);
+  const [imgSrc, setImgSrc] = useState(withBase(src));
   const [isLoading, setIsLoading] = useState(true);
   const [hasError, setHasError] = useState(false);
 
@@ -35,10 +35,11 @@ export function ProtectedImage({
   const handleImageError = () => {
     setIsLoading(false);
     setHasError(true);
-    
+
     // Try fallback if provided
-    if (fallbackSrc && imgSrc !== fallbackSrc) {
-      setImgSrc(fallbackSrc);
+    const resolvedFallback = fallbackSrc ? withBase(fallbackSrc) : undefined;
+    if (resolvedFallback && imgSrc !== resolvedFallback) {
+      setImgSrc(resolvedFallback);
     }
   };
 

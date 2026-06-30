@@ -28,6 +28,15 @@ export default defineConfig({
     outDir: path.resolve(import.meta.dirname, "dist"),
     emptyOutDir: true,
     assetsDir: "assets",
+    // Split large, rarely-changing vendor code into its own chunk so it can be
+    // cached independently of app code across deploys.
+    rollupOptions: {
+      output: {
+        manualChunks: {
+          "react-vendor": ["react", "react-dom", "wouter"],
+        },
+      },
+    },
   },
   base: process.env.NODE_ENV === "production" ? 
     (process.env.NETLIFY ? "/" : "/Repo1/") : "/",

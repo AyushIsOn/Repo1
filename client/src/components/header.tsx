@@ -26,8 +26,8 @@ export default function Header() {
             <button onClick={() => scrollToSection('properties')} className="text-sm text-neutral-600 hover:text-neutral-900 transition-colors">
               Properties
             </button>
-            <button onClick={() => scrollToSection('rooms')} className="text-sm text-neutral-600 hover:text-neutral-900 transition-colors">
-              Rooms
+            <button onClick={() => scrollToSection('location')} className="text-sm text-neutral-600 hover:text-neutral-900 transition-colors">
+              Location
             </button>
             <button onClick={() => scrollToSection('amenities')} className="text-sm text-neutral-600 hover:text-neutral-900 transition-colors">
               Amenities
@@ -66,8 +66,8 @@ export default function Header() {
               <button onClick={() => scrollToSection('properties')} className="text-neutral-600 hover:text-neutral-900 transition-colors text-left">
                 Properties
               </button>
-              <button onClick={() => scrollToSection('rooms')} className="text-neutral-600 hover:text-neutral-900 transition-colors text-left">
-                Rooms
+              <button onClick={() => scrollToSection('location')} className="text-neutral-600 hover:text-neutral-900 transition-colors text-left">
+                Location
               </button>
               <button onClick={() => scrollToSection('amenities')} className="text-neutral-600 hover:text-neutral-900 transition-colors text-left">
                 Amenities
