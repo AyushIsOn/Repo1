@@ -2,6 +2,7 @@ import { MapPin, Bus, ShoppingCart, ExternalLink } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { ProtectedImage } from "@/components/ui/protected-image";
+import { withBase } from "@/lib/utils";
 import {
   Carousel,
   CarouselContent,
@@ -167,36 +168,44 @@ export default function Location() {
             <Card className="overflow-hidden border-0 shadow-sm">
               <CardContent className="p-0">
                 <img 
-                  src="/webp-images/WhatsApp Image 2025-07-05 at 12.49.55 PM (1)_1751728025300.webp"
+                  src={withBase("/webp-images/WhatsApp Image 2025-07-05 at 12.49.55 PM (1)_1751728025300.webp")}
                   alt="Distance and time to key locations from Avni PG"
                   className="w-full h-auto object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
               </CardContent>
             </Card>
             <Card className="overflow-hidden border-0 shadow-sm">
               <CardContent className="p-0">
                 <img 
-                  src="/webp-images/WhatsApp Image 2025-07-05 at 12.49.55 PM_1751728025300.webp"
+                  src={withBase("/webp-images/WhatsApp Image 2025-07-05 at 12.49.55 PM_1751728025300.webp")}
                   alt="Travel time to important places in Jhansi"
                   className="w-full h-auto object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
               </CardContent>
             </Card>
             <Card className="overflow-hidden border-0 shadow-sm">
               <CardContent className="p-0">
                 <img 
-                  src="/webp-images/WhatsApp Image 2025-07-05 at 12.49.56 PM (1)_1751728025300.webp"
+                  src={withBase("/webp-images/WhatsApp Image 2025-07-05 at 12.49.56 PM (1)_1751728025300.webp")}
                   alt="Distance information to colleges and institutions"
                   className="w-full h-auto object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
               </CardContent>
             </Card>
             <Card className="overflow-hidden border-0 shadow-sm">
               <CardContent className="p-0">
                 <img 
-                  src="/webp-images/WhatsApp Image 2025-07-05 at 12.49.56 PM_1751728025300.webp"
+                  src={withBase("/webp-images/WhatsApp Image 2025-07-05 at 12.49.56 PM_1751728025300.webp")}
                   alt="Travel times to shopping and commercial areas"
                   className="w-full h-auto object-cover"
+                  loading="lazy"
+                  decoding="async"
                 />
               </CardContent>
             </Card>

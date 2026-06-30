@@ -1,6 +1,7 @@
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { MapPin, Phone, User } from "lucide-react";
+import { FaWhatsapp } from "react-icons/fa";
 
 export default function Contact() {
   const whatsappMessage = encodeURIComponent("Hi, I would like to inquire about PG accommodation at Avni PG");
@@ -75,7 +76,7 @@ export default function Contact() {
               className="bg-green-600 hover:bg-green-700 text-white px-6 md:px-8 py-3 md:py-4 text-base md:text-lg font-medium w-full rounded-full"
             >
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
-                <i className="fab fa-whatsapp mr-2 md:mr-3"></i>
+                <FaWhatsapp className="w-5 h-5 mr-2 md:mr-3" />
                 Message to WhatsApp
               </a>
             </Button>
